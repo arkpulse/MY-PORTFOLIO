@@ -12,3 +12,4 @@
 - 2026-11-28: routine upkeep
 - 2026-11-30: routine upkeep
 - 2026-12-01: routine upkeep
+- 2026-12-02: routine upkeep
